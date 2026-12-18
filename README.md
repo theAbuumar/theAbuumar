@@ -3,7 +3,7 @@
 <img src="assets/hero-light.svg" width="100%" alt="Abuumar Sharipov, frontend developer. A black hole with a glowing disk against a field of stars">
 </picture>
 
-I build web interfaces and teach programming.
+<p align="center">I also teach JavaScript, React and C++ to beginners.</p>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/my-stack-dark.svg">
