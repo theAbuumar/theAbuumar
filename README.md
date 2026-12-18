@@ -1,16 +1,13 @@
-## Hi there 👋
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+<img src="assets/hero-light.svg" width="100%" alt="Abuumar Sharipov, frontend developer. A black hole with a glowing disk against a field of stars">
+</picture>
 
-<!--
-**theAbuumar/theAbuumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web interfaces and teach programming.
 
-Here are some ideas to get you started:
+`TypeScript` `JavaScript` `React` `Redux Toolkit` `Zustand` `Tailwind CSS` `MUI`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+<img src="assets/snake-light.svg" width="100%" alt="Decorative snake animation">
+</picture>
